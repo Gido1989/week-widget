@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Warmtebouw weeknummer</title>
+  <title>Actueel weeknummer</title>
   <style>
     html, body {
       width: 100%;
       height: 100%;
       margin: 0;
+      padding: 0;
       overflow: hidden;
       background: transparent;
       font-family: Arial, Helvetica, sans-serif;
@@ -20,34 +21,19 @@
       justify-content: center;
     }
 
-    .week-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 180px;
-      padding: 14px 24px;
-      border: 2px solid rgba(255,255,255,0.35);
-      border-radius: 12px;
-      background: rgba(0,0,0,0.55);
-      box-sizing: border-box;
-    }
-
     #week {
       color: #ffffff;
-      font-size: clamp(28px, 8vw, 74px);
+      font-size: clamp(28px, 10vw, 96px);
       font-weight: 800;
       line-height: 1;
       letter-spacing: 0.5px;
       white-space: nowrap;
       text-transform: uppercase;
-      text-shadow: 0 2px 6px rgba(0,0,0,0.5);
     }
   </style>
 </head>
 <body>
-  <div class="week-badge">
-    <div id="week">WEEK --</div>
-  </div>
+  <div id="week">WEEK --</div>
 
   <script>
     function getISOWeek(date) {
